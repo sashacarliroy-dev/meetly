@@ -1039,33 +1039,60 @@ async function notifyNewActivity(category, name){
 }
 
 Object.assign(STR.fr, {
-  signInSub:"Pas besoin de mot de passe : on t'envoie un code par e-mail. Ton compte est créé automatiquement.",
-  sendCode:"Recevoir mon code", codeTitle:"Entre ton code",
-  codeText:(email)=>`On a envoyé un code à 9 chiffres à ${email}. Regarde aussi dans les spams.`,
-  codeBtn:"Valider", codeWrong:"Code incorrect ou expiré. Réessaie ou demande un nouveau code.",
-  codeResend:"Renvoyer un code", codeResent:"Nouveau code envoyé", codeChangeEmail:"Changer d'e-mail",
+  signInTitle:"Connecte-toi à Meetly", signInSub:"Avec ton e-mail et ton mot de passe, ou Face ID si tu l'as activé.",
+  signUpTitle:"Crée ton compte", signUpSub:"Ton e-mail et un mot de passe, c'est tout. Pas de code à attendre.",
+  tabSignIn:"Se connecter", tabSignUp:"Créer un compte", signUpBtn:"Créer mon compte", choosePasswordPlaceholder:"Mot de passe (min. 8 caractères)", emailLabel:"Ton e-mail",
+  passwordMissing:"Entre ton mot de passe.", emailNotConfirmed:"Ce compte n'est pas encore confirmé. Utilise « Mot de passe oublié ? ».",
+  accountExists:"Un compte existe déjà avec cet e-mail. Connecte-toi, ou utilise « Mot de passe oublié ? ».",
+  checkEmailToConfirm:"Compte créé. Ouvre l'e-mail de confirmation, puis connecte-toi ici.",
+  forgotLink:"Mot de passe oublié ?", forgotTitle:"Mot de passe oublié", forgotSub:"Entre ton e-mail : on t'envoie un lien pour choisir un nouveau mot de passe.",
+  forgotBtn:"Recevoir le lien", backToSignIn:"Retour à la connexion",
+  resetSent:(email)=>`C'est envoyé à ${email}. Ouvre le lien dans l'e-mail (regarde aussi dans les spams).`,
+  tooManyEmails:"Trop de demandes d'un coup. Réessaie dans une minute.",
+  resetTitle:"Choisis ton mot de passe", resetSub:"C'est celui que tu utiliseras pour te connecter à Meetly.", resetBtn:"Enregistrer",
+  resetLinkExpired:"Le lien a expiré. Redemande-en un avec « Mot de passe oublié ? ».", samePassword:"Choisis un mot de passe différent de l'ancien.",
+  oldAccountHint:"Inscrit avant avec un code ? Clique sur « Mot de passe oublié ? » pour créer ton mot de passe.",
+  passwordHint:"Pour changer ton mot de passe, entre le nouveau ici.",
   moreOptions:"Autres options", passkeyPromptTitle:"Activer Face ID / empreinte ?",
-  passkeyPromptText:"La prochaine fois, tu te connectes en un seul geste, sans code ni mot de passe.",
+  passkeyPromptText:"La prochaine fois, tu te connectes en un seul geste, sans taper ton mot de passe.",
   passkeyPromptYes:"Activer", passkeyPromptNo:"Plus tard", emailInvalid:"Entre une adresse e-mail valide.",
 });
 Object.assign(STR.en, {
-  signInSub:"No password needed: we'll email you a code. Your account is created automatically.",
-  sendCode:"Send me a code", codeTitle:"Enter your code",
-  codeText:(email)=>`We sent a 9-digit code to ${email}. Check your spam folder too.`,
-  codeBtn:"Confirm", codeWrong:"Wrong or expired code. Try again or request a new one.",
-  codeResend:"Send a new code", codeResent:"New code sent", codeChangeEmail:"Change email",
+  signInTitle:"Sign in to Meetly", signInSub:"With your email and password, or Face ID if you turned it on.",
+  signUpTitle:"Create your account", signUpSub:"Just your email and a password. No code to wait for.",
+  tabSignIn:"Sign in", tabSignUp:"Create account", signUpBtn:"Create my account", choosePasswordPlaceholder:"Password (min. 8 characters)", emailLabel:"Your email",
+  passwordMissing:"Enter your password.", emailNotConfirmed:"This account isn't confirmed yet. Use “Forgot password?”.",
+  accountExists:"An account already exists with this email. Sign in, or use “Forgot password?”.",
+  checkEmailToConfirm:"Account created. Open the confirmation email, then sign in here.",
+  forgotLink:"Forgot password?", forgotTitle:"Forgot password", forgotSub:"Enter your email and we'll send you a link to choose a new password.",
+  forgotBtn:"Send me the link", backToSignIn:"Back to sign in",
+  resetSent:(email)=>`Sent to ${email}. Open the link in the email (check spam too).`,
+  tooManyEmails:"Too many requests. Try again in a minute.",
+  resetTitle:"Choose your password", resetSub:"You'll use it to sign in to Meetly.", resetBtn:"Save",
+  resetLinkExpired:"The link has expired. Request a new one with “Forgot password?”.", samePassword:"Choose a password different from the old one.",
+  oldAccountHint:"Signed up with a code before? Tap “Forgot password?” to create your password.",
+  passwordHint:"To change your password, enter the new one here.",
   moreOptions:"Other options", passkeyPromptTitle:"Turn on Face ID / fingerprint?",
-  passkeyPromptText:"Next time, sign in with one touch, no code or password.",
+  passkeyPromptText:"Next time, sign in with one touch, no need to type your password.",
   passkeyPromptYes:"Turn on", passkeyPromptNo:"Later", emailInvalid:"Enter a valid email address.",
 });
 Object.assign(STR.es, {
-  signInSub:"Sin contraseña: te enviamos un código por email. Tu cuenta se crea automáticamente.",
-  sendCode:"Recibir mi código", codeTitle:"Introduce tu código",
-  codeText:(email)=>`Hemos enviado un código de 9 cifras a ${email}. Mira también en spam.`,
-  codeBtn:"Validar", codeWrong:"Código incorrecto o caducado. Inténtalo de nuevo o pide otro.",
-  codeResend:"Enviar otro código", codeResent:"Nuevo código enviado", codeChangeEmail:"Cambiar email",
+  signInTitle:"Inicia sesión en Meetly", signInSub:"Con tu email y contraseña, o Face ID si lo activaste.",
+  signUpTitle:"Crea tu cuenta", signUpSub:"Solo tu email y una contraseña. Sin códigos.",
+  tabSignIn:"Iniciar sesión", tabSignUp:"Crear cuenta", signUpBtn:"Crear mi cuenta", choosePasswordPlaceholder:"Contraseña (mín. 8 caracteres)", emailLabel:"Tu email",
+  passwordMissing:"Introduce tu contraseña.", emailNotConfirmed:"Esta cuenta aún no está confirmada. Usa «¿Olvidaste tu contraseña?».",
+  accountExists:"Ya existe una cuenta con este email. Inicia sesión o usa «¿Olvidaste tu contraseña?».",
+  checkEmailToConfirm:"Cuenta creada. Abre el email de confirmación y luego inicia sesión aquí.",
+  forgotLink:"¿Olvidaste tu contraseña?", forgotTitle:"Contraseña olvidada", forgotSub:"Introduce tu email y te enviamos un enlace para elegir una nueva contraseña.",
+  forgotBtn:"Recibir el enlace", backToSignIn:"Volver a iniciar sesión",
+  resetSent:(email)=>`Enviado a ${email}. Abre el enlace del email (mira también en spam).`,
+  tooManyEmails:"Demasiadas solicitudes. Inténtalo en un minuto.",
+  resetTitle:"Elige tu contraseña", resetSub:"La usarás para iniciar sesión en Meetly.", resetBtn:"Guardar",
+  resetLinkExpired:"El enlace ha caducado. Pide otro con «¿Olvidaste tu contraseña?».", samePassword:"Elige una contraseña distinta de la anterior.",
+  oldAccountHint:"¿Te registraste antes con un código? Pulsa «¿Olvidaste tu contraseña?» para crear tu contraseña.",
+  passwordHint:"Para cambiar tu contraseña, escribe la nueva aquí.",
   moreOptions:"Otras opciones", passkeyPromptTitle:"¿Activar Face ID / huella?",
-  passkeyPromptText:"La próxima vez, entras con un solo gesto, sin código ni contraseña.",
+  passkeyPromptText:"La próxima vez, entras con un solo gesto, sin escribir tu contraseña.",
   passkeyPromptYes:"Activar", passkeyPromptNo:"Más tarde", emailInvalid:"Introduce un email válido.",
 });
 
@@ -1142,6 +1169,8 @@ const VAPID_PUBLIC_KEY = "BENMwnE-pmn1UyF7uMw5mtbS_91-3EZK3n6REgUZFTX77MVaNxWCEv
 const SUPABASE_KEY = "sb_publishable_QoVh-UMY7UQY1LSr56A9ZA_Ex3LqI9n";
 let sb = null;
 let sbReady = false;
+/* Retour depuis l'e-mail « Mot de passe oublié » : on le repère avant que Supabase ne nettoie l'URL */
+const AUTH_RECOVERY_RETURN = /type=recovery/.test(location.hash) || /[?&]reset=1/.test(location.search);
 try {
   if (window.supabase && window.supabase.createClient) {
     sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
@@ -1167,10 +1196,10 @@ const state = {
   createForm:{category:"", name:"", date:"", time:"", location:"", need:4, min:4, confirmByDate:"", confirmByTime:"", price:"", description:"", level:"all"},
   chatFor:null, chatMessages:{},
   user:null,       // {id, email, name, avatar} once logged in, else null
-  authBusy:false, authSentTo:null, loading:true, unseenCount:0,
+  authBusy:false, authMode:"login", authInfo:"", loading:true, unseenCount:0,
   editingProfile:false, profileForm:{name:"", bio:"", avatarPreview:null, avatarFile:null, busy:false},
   editForm:null, unreadChatActivityIds: new Set(), statsData: null, viewedProfile:null, selectedProfileId:null,
-  usePasswordLogin:false, authEmailDraft:"", notifStatus:null, showIosInstallHelp:false, notifBusy:false,
+  authEmailDraft:"", notifStatus:null, showIosInstallHelp:false, notifBusy:false,
   showOnboarding: !localStorage.getItem("meetly-onboarding-seen"),
 };
 
@@ -1469,13 +1498,18 @@ async function initAuth(){
       } catch(e){ console.error("auto passkey sign-in failed", e); }
     }
   }
-  sb.auth.onAuthStateChange(async (_event, session) => {
+  if (AUTH_RECOVERY_RETURN) {
+    try { history.replaceState(null, "", location.pathname); } catch(e){}
+    openAuthModal("reset");
+  }
+  sb.auth.onAuthStateChange(async (event, session) => {
+    if (event === "PASSWORD_RECOVERY" && state.authMode !== "reset") openAuthModal("reset");
     if (session) { await onAuthed(session.user); }
     else { state.user = null; render(); }
   });
 }
-function openAuthModal(){
-  state.authSentTo = null; state.authError = "";
+function openAuthModal(mode){
+  state.authMode = mode || "login"; state.authError = ""; state.authInfo = "";
   renderAuthModal();
   document.getElementById("auth-overlay").style.display = "flex";
 }
@@ -1493,28 +1527,63 @@ function renderAuthModal(){
     </div>`;
     return;
   }
-  if (state.authSentTo){
+  const inputStyle = "width:100%; background:var(--mist); border:none; border-radius:10px; padding:13px 16px; font-size:14px; outline:none; margin-bottom:12px;";
+  const linkStyle = "background:none; border:none; color:var(--slate); font-size:12.5px; text-decoration:underline; cursor:pointer;";
+  const errHTML = state.authError ? `<div style="font-size:12.5px; color:var(--coral); margin:-4px 0 10px;">${esc(state.authError)}</div>` : "";
+  const infoHTML = state.authInfo ? `<div style="font-size:13px; color:var(--ink); background:var(--mist); border-radius:10px; padding:10px 12px; margin-bottom:12px; line-height:1.45;">${esc(state.authInfo)}</div>` : "";
+  const busyLabel = (label)=> state.authBusy ? esc(t('sending')) : esc(label);
+  const emailField = `<input id="auth-email-input" type="email" name="email" autocomplete="${state.authMode==='signup'?'username':'email'}" inputmode="email" placeholder="${esc(t('emailLabel'))}" value="${esc(state.authEmailDraft||'')}"
+      oninput="state.authEmailDraft=this.value;" style="${inputStyle}">`;
+  const mode = state.authMode;
+
+  /* Choisir un nouveau mot de passe (retour du lien reçu par e-mail) */
+  if (mode === "reset"){
     body.innerHTML = `
-      <div style="text-align:center;">
-        <div style="font-size:32px; margin-bottom:10px;">📩</div>
-        <div class="fd" style="font-weight:700; font-size:19px; margin-bottom:6px;">${esc(t('codeTitle'))}</div>
-        <div style="font-size:13.5px; color:var(--slate); margin-bottom:16px;">${esc(t('codeText', state.authSentTo))}</div>
-        <input id="auth-code-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="•••••••••"
-          oninput="codeInput(this, event)"
-          style="width:100%; background:var(--mist); border:none; border-radius:12px; padding:14px 16px; font-size:26px; letter-spacing:.25em; text-align:center; font-family:'Space Grotesk',monospace; outline:none; margin-bottom:12px;">
-        ${state.authError ? `<div style="font-size:12.5px; color:var(--coral); margin-bottom:10px;">${esc(state.authError)}</div>` : ""}
-        <button class="btn btn-primary btn-full" ${state.authBusy?"disabled":""} onclick="verifyCode()">${state.authBusy?esc(t('sending')):esc(t('codeBtn'))}</button>
-        <div style="display:flex; justify-content:space-between; margin-top:12px;">
-          <button onclick="resendCode()" style="background:none; border:none; color:var(--slate); font-size:12.5px; text-decoration:underline; cursor:pointer;">${esc(t('codeResend'))}</button>
-          <button onclick="state.authSentTo=null; state.authError=''; renderAuthModal();" style="background:none; border:none; color:var(--slate); font-size:12.5px; text-decoration:underline; cursor:pointer;">${esc(t('codeChangeEmail'))}</button>
-        </div>
-      </div>`;
-    setTimeout(()=>{ const i=document.getElementById('auth-code-input'); if(i) i.focus(); }, 50);
+      <div class="fd" style="font-weight:700; font-size:20px; margin-bottom:6px;">${esc(t('resetTitle'))}</div>
+      <div style="font-size:13.5px; color:var(--slate); margin-bottom:18px;">${esc(t('resetSub'))}</div>
+      <input id="auth-password-input" type="password" autocomplete="new-password" placeholder="${esc(t('newPasswordPlaceholder'))}" style="${inputStyle}">
+      <input id="auth-password2-input" type="password" autocomplete="new-password" placeholder="${esc(t('confirmPasswordPlaceholder'))}" style="${inputStyle}">
+      ${errHTML}
+      <button class="btn btn-primary btn-full" ${state.authBusy?"disabled":""} onclick="saveNewPassword()">${busyLabel(t('resetBtn'))}</button>`;
     return;
   }
+
+  /* Mot de passe oublié : on envoie un lien par e-mail */
+  if (mode === "forgot"){
+    body.innerHTML = `
+      <div class="fd" style="font-weight:700; font-size:20px; margin-bottom:6px;">${esc(t('forgotTitle'))}</div>
+      <div style="font-size:13.5px; color:var(--slate); margin-bottom:18px;">${esc(t('forgotSub'))}</div>
+      ${infoHTML}
+      ${emailField}
+      ${errHTML}
+      <button class="btn btn-primary btn-full" ${state.authBusy?"disabled":""} onclick="sendResetLink()">${busyLabel(t('forgotBtn'))}</button>
+      <button onclick="openAuthModal('login')" style="${linkStyle} margin-top:14px; display:block; width:100%; text-align:center;">${esc(t('backToSignIn'))}</button>`;
+    return;
+  }
+
+  const tab = (m, label)=> `<button onclick="state.authMode='${m}'; state.authError=''; state.authInfo=''; renderAuthModal();"
+      style="flex:1; border:none; border-radius:9px; padding:9px 0; font-size:13.5px; font-weight:700; cursor:pointer; ${mode===m ? 'background:var(--paper); color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.12);' : 'background:transparent; color:var(--slate);'}">${esc(label)}</button>`;
+  const tabs = `<div style="display:flex; gap:4px; background:var(--mist); border-radius:12px; padding:4px; margin-bottom:18px;">${tab('login', t('tabSignIn'))}${tab('signup', t('tabSignUp'))}</div>`;
+
+  if (mode === "signup"){
+    body.innerHTML = `
+      <div class="fd" style="font-weight:700; font-size:20px; margin-bottom:6px;">${esc(t('signUpTitle'))}</div>
+      <div style="font-size:13.5px; color:var(--slate); margin-bottom:16px;">${esc(t('signUpSub'))}</div>
+      ${tabs}
+      ${infoHTML}
+      ${emailField}
+      <input id="auth-password-input" type="password" name="new-password" autocomplete="new-password" placeholder="${esc(t('choosePasswordPlaceholder'))}" style="${inputStyle}">
+      <input id="auth-password2-input" type="password" autocomplete="new-password" placeholder="${esc(t('confirmPasswordPlaceholder'))}" style="${inputStyle}">
+      ${errHTML}
+      <button class="btn btn-primary btn-full" ${state.authBusy?"disabled":""} onclick="signUpWithPassword()">${busyLabel(t('signUpBtn'))}</button>`;
+    return;
+  }
+
+  /* Se connecter */
   body.innerHTML = `
     <div class="fd" style="font-weight:700; font-size:20px; margin-bottom:6px;">${esc(t('signInTitle'))}</div>
-    <div style="font-size:13.5px; color:var(--slate); margin-bottom:18px;">${esc(t('signInSub'))}</div>
+    <div style="font-size:13.5px; color:var(--slate); margin-bottom:16px;">${esc(t('signInSub'))}</div>
+    ${tabs}
     ${passkeySupported() ? `
     <button class="btn btn-primary btn-full" ${state.authBusy?"disabled":""} onclick="signInWithPasskey()" style="margin-bottom:14px;">
       ${state.authBusy?esc(t('sending')):`🔐 ${esc(t('signInWithPasskey'))}`}
@@ -1525,72 +1594,90 @@ function renderAuthModal(){
       <div style="flex:1; height:1px; background:var(--mist2);"></div>
     </div>
     ` : ""}
-    <input id="auth-email-input" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" value="${esc(state.authEmailDraft||'')}"
-      oninput="state.authEmailDraft=this.value;"
-      style="width:100%; background:var(--mist); border:none; border-radius:10px; padding:13px 16px; font-size:14px; outline:none; margin-bottom:12px;">
-    ${state.authError ? `<div style="font-size:12.5px; color:var(--coral); margin:-4px 0 10px;">${esc(state.authError)}</div>` : ""}
-    ${state.usePasswordLogin ? `
-    <input id="auth-password-input" type="password" name="password" autocomplete="current-password" placeholder="${esc(t('passwordLabel'))}"
-      style="width:100%; background:var(--mist); border:none; border-radius:10px; padding:13px 16px; font-size:14px; outline:none; margin-bottom:12px;">
-    <button class="btn btn-secondary btn-full" ${state.authBusy?"disabled":""} onclick="signInWithPassword()">${state.authBusy?esc(t('sending')):esc(t('signIn'))}</button>
-    <button onclick="state.usePasswordLogin=false; renderAuthModal();" style="background:none; border:none; color:var(--slate); font-size:12.5px; text-decoration:underline; cursor:pointer; margin-top:10px; display:block; width:100%; text-align:center;">${esc(t('useMagicLinkInstead'))}</button>
-    ` : `
-    <button class="btn ${passkeySupported()?'btn-secondary':'btn-primary'} btn-full" ${state.authBusy?"disabled":""} onclick="sendMagicLink()">${state.authBusy?esc(t('sending')):esc(t('sendCode'))}</button>
-    <button id="use-password-toggle" onclick="state.usePasswordLogin=true; renderAuthModal();" style="background:none; border:none; color:var(--slate); font-size:12.5px; text-decoration:underline; cursor:pointer; margin-top:12px; width:100%; text-align:center;">${esc(t('moreOptions'))} : ${esc(t('usePasswordInstead').toLowerCase())}</button>
-    `}
+    ${infoHTML}
+    ${emailField}
+    <input id="auth-password-input" type="password" name="password" autocomplete="current-password" placeholder="${esc(t('passwordLabel'))}" style="${inputStyle}"
+      onkeydown="if(event.key==='Enter') signInWithPassword();">
+    ${errHTML}
+    <button class="btn ${passkeySupported()?'btn-secondary':'btn-primary'} btn-full" ${state.authBusy?"disabled":""} onclick="signInWithPassword()">${busyLabel(t('signIn'))}</button>
+    <button onclick="openAuthModal('forgot')" style="${linkStyle} margin-top:14px; display:block; width:100%; text-align:center;">${esc(t('forgotLink'))}</button>
+    <div style="font-size:11.5px; color:var(--slate); text-align:center; margin-top:10px; line-height:1.45;">${esc(t('oldAccountHint'))}</div>
   `;
 }
+function authFields(){
+  const email = ((document.getElementById("auth-email-input")||{}).value||"").trim();
+  const password = (document.getElementById("auth-password-input")||{}).value||"";
+  const password2 = (document.getElementById("auth-password2-input")||{}).value||"";
+  state.authEmailDraft = email;
+  return { email, password, password2 };
+}
+function authFail(msg){ state.authBusy = false; state.authError = msg; state.authInfo = ""; renderAuthModal(); }
+const emailOk = (e)=> /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
 async function signInWithPassword(){
-  if (!sbReady) return;
-  const emailInput = document.getElementById("auth-email-input");
-  const pwInput = document.getElementById("auth-password-input");
-  const email = (emailInput.value||"").trim();
-  const password = pwInput.value||"";
-  if(!email || !email.includes("@") || !password) return;
-  state.authBusy = true; renderAuthModal();
+  if (!sbReady || state.authBusy) return;
+  const { email, password } = authFields();
+  if(!emailOk(email)) return authFail(t('emailInvalid'));
+  if(!password) return authFail(t('passwordMissing'));
+  state.authBusy = true; state.authError = ""; renderAuthModal();
   const { error } = await sb.auth.signInWithPassword({ email, password });
   state.authBusy = false;
-  if(error){ console.error(error); showToast(t('wrongPassword')); renderAuthModal(); return; }
+  if(error){
+    console.error(error);
+    return authFail(/confirm/i.test(error.message||"") ? t('emailNotConfirmed') : t('wrongPassword'));
+  }
   closeAuthModal();
   maybeOfferPasskey();
 }
-async function sendMagicLink(){
-  if (!sbReady) return;
-  const input = document.getElementById("auth-email-input");
-  const email = (input.value||"").trim();
-  if(!email || !email.includes("@")){ state.authError = t('emailInvalid'); renderAuthModal(); return; }
-  state.authBusy = true; state.authError = ""; renderAuthModal();
-  const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: window.location.href.split("#")[0] } });
-  state.authBusy = false;
-  if (error) { console.error(error); state.authError = error.message; renderAuthModal(); return; }
-  state.authSentTo = email;
-  renderAuthModal();
-}
-async function resendCode(){
-  if (!sbReady || !state.authSentTo) return;
-  const { error } = await sb.auth.signInWithOtp({ email: state.authSentTo, options: { emailRedirectTo: window.location.href.split("#")[0] } });
-  if (error) { console.error(error); state.authError = error.message; renderAuthModal(); return; }
-  state.authError = ""; showToast(t('codeResent')); renderAuthModal();
-}
-/* Le code peut faire de 6 à 10 chiffres selon le réglage Supabase.
-   On ne valide plus automatiquement dès 6 chiffres (ça coupait les codes plus longs) :
-   validation auto seulement si le code arrive d'un coup (collage ou remplissage auto iPhone). */
-function codeInput(el, ev){
-  el.value = el.value.replace(/\D/g,'').slice(0,10);
-  const pasted = ev && (ev.inputType==="insertFromPaste" || ev.inputType==="insertReplacementText" || !ev.inputType || (ev.data && ev.data.length>1));
-  if ((pasted && el.value.length>=6) || el.value.length===9) verifyCode();
-}
-async function verifyCode(){
+async function signUpWithPassword(){
   if (!sbReady || state.authBusy) return;
-  const input = document.getElementById("auth-code-input");
-  const token = ((input && input.value)||"").replace(/\D/g,"");
-  if(token.length < 6 || token.length > 10) return;
+  const { email, password, password2 } = authFields();
+  if(!emailOk(email)) return authFail(t('emailInvalid'));
+  if(password.length < 8) return authFail(t('passwordTooShort'));
+  if(password !== password2) return authFail(t('passwordMismatch'));
   state.authBusy = true; state.authError = ""; renderAuthModal();
-  const { error } = await sb.auth.verifyOtp({ email: state.authSentTo, token, type: "email" });
+  const { data, error } = await sb.auth.signUp({ email, password, options: { emailRedirectTo: window.location.href.split("#")[0] } });
   state.authBusy = false;
-  if (error) { console.error(error); state.authError = t('codeWrong'); renderAuthModal(); return; }
-  state.authSentTo = null;
+  if(error){
+    console.error(error);
+    if(/already|registered|exists/i.test(error.message||"")) return authFail(t('accountExists'));
+    if(/password/i.test(error.message||"")) return authFail(t('passwordTooShort'));
+    return authFail(error.message);
+  }
+  /* Compte déjà existant : Supabase renvoie un utilisateur sans identité */
+  if(data && data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) return authFail(t('accountExists'));
+  if(!data || !data.session){
+    /* « Confirm email » encore activé dans Supabase */
+    state.authMode = "login"; state.authInfo = t('checkEmailToConfirm'); renderAuthModal(); return;
+  }
   closeAuthModal();
+  maybeOfferPasskey();
+}
+async function sendResetLink(){
+  if (!sbReady || state.authBusy) return;
+  const { email } = authFields();
+  if(!emailOk(email)) return authFail(t('emailInvalid'));
+  state.authBusy = true; state.authError = ""; renderAuthModal();
+  const base = window.location.href.split("#")[0].split("?")[0];
+  const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: base + "?reset=1" });
+  state.authBusy = false;
+  if(error){ console.error(error); return authFail(/rate|seconds|limit/i.test(error.message||"") ? t('tooManyEmails') : error.message); }
+  state.authInfo = t('resetSent', email); state.authError = ""; renderAuthModal();
+}
+async function saveNewPassword(){
+  if (!sbReady || state.authBusy) return;
+  const { password, password2 } = authFields();
+  if(password.length < 8) return authFail(t('passwordTooShort'));
+  if(password !== password2) return authFail(t('passwordMismatch'));
+  state.authBusy = true; state.authError = ""; renderAuthModal();
+  const { error } = await sb.auth.updateUser({ password });
+  state.authBusy = false;
+  if(error){
+    console.error(error);
+    return authFail(/different|same/i.test(error.message||"") ? t('samePassword') : t('resetLinkExpired'));
+  }
+  state.authMode = "login";
+  closeAuthModal();
+  showToast(t('passwordSaved'));
   maybeOfferPasskey();
 }
 /* Proposer Face ID / empreinte juste après une connexion par code ou mot de passe */
